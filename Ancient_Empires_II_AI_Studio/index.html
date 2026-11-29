@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#10141c" />
+  <!-- SEO / social sharing (Open Graph + Twitter Card) -->
+  <meta name="description" content="Bản làm lại fan-made game Ancient Empires II (Macrospace, 2005) thành web app chạy trên điện thoại: luật gốc, 8 màn chiến dịch, đấu tự do 2–4 phe, phòng chơi online." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ancient Empires II" />
+  <meta property="og:title" content="Ancient Empires II — bản làm lại" />
+  <meta property="og:description" content="Chiến lược pixel cổ điển: luật gốc, 8 màn chiến dịch, đấu tự do 2–4 phe, phòng chơi online bằng mã phòng. Chơi ngay trên điện thoại, không cần đăng nhập." />
+  <meta property="og:url" content="https://ae2rm.xn--nhin-ipa.vn/" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:image" content="https://ae2rm.xn--nhin-ipa.vn/assets/splash.png" />
+  <meta property="og:image:alt" content="Ancient Empires II" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ancient Empires II — bản làm lại web" />
+  <meta name="twitter:description" content="Chiến lược pixel cổ điển: luật gốc, 8 màn chiến dịch, đấu tự do 2–4 phe, phòng chơi online. Chơi ngay trên điện thoại." />
+  <meta name="twitter:image" content="https://ae2rm.xn--nhin-ipa.vn/assets/splash.png" />
+  <!-- Google sign-in needs to see our origin; overrides "Referrer-Policy: same-origin" added by the custom-domain zone. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" href="data:," />
+  <title>Ancient Empires II</title>
+  <script type="module" src="/src/main.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ClVE7LVW.css">
+</head>
+<body>
+  <div id="app">
+    <header id="hud">
+      <div id="hud-row">
+        <div id="hud-portrait"></div>
+        <div class="hud-stat" id="hud-gold"></div>
+        <div class="hud-stat" id="hud-units"></div>
+        <div class="hud-stat" id="hud-turn"><span id="turn-label">T</span><span id="turn">1</span></div>
+        <button id="objective-btn" class="hud-btn hidden" aria-label="Objective"></button>
+        <button id="menu-btn" class="hud-btn" aria-label="Menu"></button>
+        <button id="end-turn" class="hud-btn primary"></button>
+      </div>
+      <div id="hud-line" aria-live="polite"></div>
+    </header>
+    <div id="stage">
+      <canvas id="map"></canvas>
+      <div id="info"></div>
+    </div>
+    <div id="menu" class="sheet hidden"></div>
+    <div id="unit-menu" class="hidden"></div>
+    <div id="fade"></div>
+    <div id="dialog" class="hidden"></div>
+    <div id="banner" class="hidden"></div>
+    <div id="story" class="hidden"></div>
+    <div id="start" class="overlay"></div>
+  </div>
+</body>
+</html>
